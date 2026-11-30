@@ -1,0 +1,5 @@
+producto,demanda_prom_8sem,sd_error_semanal,SS_PT,ROP_PT,inv_actual,cobertura_actual_sem,capacidad_p98,sem_demanda>capacidad,lead_medio_d,lead_sd_d,lead_p95_d,anticipacion_compra_sem,SS_MP,ROP_MP,cobertura_MP_sem,%var_SS_por_proveedor,estado_PT
+Nevera 448 litros,1050.37,61.81,101.98,1178.8,1179.0,1.09,1152.92,0,11.83,3.2,17.7,3,802.61,2577.28,2.45,97.27,OK
+Estufa empotrar cristal,1335.74,36.41,60.08,1356.53,1002.0,0.77,1310.94,11,11.86,3.2,17.0,3,1011.56,3273.88,2.45,99.4,PRODUCIR (bajo ROP)
+Campana 60 cm,1130.78,45.71,75.43,1237.65,1053.0,0.91,1297.16,0,12.06,3.18,17.85,3,853.39,2801.2,2.48,98.65,PRODUCIR (bajo ROP)
+Lavadora 14 kilos,1005.49,57.23,94.44,1114.81,1047.0,1.03,1101.74,0,12.19,3.87,20.0,3,924.92,2676.24,2.66,98.18,PRODUCIR (bajo ROP)

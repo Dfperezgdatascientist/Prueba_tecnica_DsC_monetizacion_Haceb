@@ -1,0 +1,845 @@
+{
+ "inv_resid_std": 269.43,
+ "crec_interanual": {
+  "Nevera 448 litros": 0.411,
+  "Estufa empotrar cristal": 0.271,
+  "Campana 60 cm": 0.325,
+  "Lavadora 14 kilos": 0.484
+ },
+ "ratio_mcop": {
+  "Campana 60 cm": 0.343,
+  "Estufa empotrar cristal": 0.973,
+  "Lavadora 14 kilos": 1.711,
+  "Nevera 448 litros": 3.455
+ },
+ "desc_operativo": {
+  "mora_mediana": {
+   "Campana 60 cm": 26.25,
+   "Estufa empotrar cristal": 25.75,
+   "Lavadora 14 kilos": 29.9,
+   "Nevera 448 litros": 27.9
+  },
+  "mora_p90": {
+   "Campana 60 cm": 53.29,
+   "Estufa empotrar cristal": 51.57,
+   "Lavadora 14 kilos": 47.45,
+   "Nevera 448 litros": 50.77
+  },
+  "lead_medio_dias": {
+   "Campana 60 cm": 12.058,
+   "Estufa empotrar cristal": 11.856,
+   "Lavadora 14 kilos": 12.192,
+   "Nevera 448 litros": 11.827
+  },
+  "lead_sd_dias": {
+   "Campana 60 cm": 3.18,
+   "Estufa empotrar cristal": 3.203,
+   "Lavadora 14 kilos": 3.867,
+   "Nevera 448 litros": 3.197
+  },
+  "lead_p95_dias": {
+   "Campana 60 cm": 17.85,
+   "Estufa empotrar cristal": 17.0,
+   "Lavadora 14 kilos": 20.0,
+   "Nevera 448 litros": 17.7
+  },
+  "cobertura_media_sem": {
+   "Campana 60 cm": 1.737,
+   "Estufa empotrar cristal": 1.223,
+   "Lavadora 14 kilos": 2.51,
+   "Nevera 448 litros": 2.11
+  },
+  "pct_sem_cobertura<1": {
+   "Campana 60 cm": 13.462,
+   "Estufa empotrar cristal": 27.885,
+   "Lavadora 14 kilos": 2.885,
+   "Nevera 448 litros": 5.769
+  },
+  "pct_sem_cobertura>3": {
+   "Campana 60 cm": 6.731,
+   "Estufa empotrar cristal": 0.0,
+   "Lavadora 14 kilos": 31.731,
+   "Nevera 448 litros": 14.423
+  }
+ },
+ "ident": [
+  {
+   "producto": "Nevera 448 litros",
+   "λ_MLE (78 sem)": 1.35,
+   "λ_MLE (104 sem)": 0.51,
+   "CV semestral medio": 0.108,
+   "CV semestral sd": 0.02,
+   "ADF p (nivel)": 0.2052,
+   "ADF p (Δ1)": 0.0,
+   "KPSS p (nivel)": 0.0181,
+   "KPSS p (Δ1)": 0.1,
+   "d": 1
+  },
+  {
+   "producto": "Estufa empotrar cristal",
+   "λ_MLE (78 sem)": -1.28,
+   "λ_MLE (104 sem)": 0.81,
+   "CV semestral medio": 0.065,
+   "CV semestral sd": 0.012,
+   "ADF p (nivel)": 0.7002,
+   "ADF p (Δ1)": 0.0,
+   "KPSS p (nivel)": 0.01,
+   "KPSS p (Δ1)": 0.0417,
+   "d": 1
+  },
+  {
+   "producto": "Campana 60 cm",
+   "λ_MLE (78 sem)": 2.15,
+   "λ_MLE (104 sem)": 0.54,
+   "CV semestral medio": 0.085,
+   "CV semestral sd": 0.01,
+   "ADF p (nivel)": 0.2515,
+   "ADF p (Δ1)": 0.0,
+   "KPSS p (nivel)": 0.01,
+   "KPSS p (Δ1)": 0.0417,
+   "d": 1
+  },
+  {
+   "producto": "Lavadora 14 kilos",
+   "λ_MLE (78 sem)": 1.19,
+   "λ_MLE (104 sem)": 0.47,
+   "CV semestral medio": 0.143,
+   "CV semestral sd": 0.046,
+   "ADF p (nivel)": 0.4992,
+   "ADF p (Δ1)": 0.0,
+   "KPSS p (nivel)": 0.0368,
+   "KPSS p (Δ1)": 0.1,
+   "d": 1
+  }
+ ],
+ "lambda": {
+  "Nevera 448 litros": 0.0,
+  "Estufa empotrar cristal": 0.0,
+  "Campana 60 cm": 0.0,
+  "Lavadora 14 kilos": 0.0
+ },
+ "seleccion_lambda": [
+  {
+   "λ": 0.0,
+   "Campana 60 cm": 8.973,
+   "Estufa empotrar cristal": 6.533,
+   "Lavadora 14 kilos": 6.436,
+   "Nevera 448 litros": 7.126,
+   "promedio": 7.267
+  },
+  {
+   "λ": 0.5,
+   "Campana 60 cm": 10.575,
+   "Estufa empotrar cristal": 7.5,
+   "Lavadora 14 kilos": 4.772,
+   "Nevera 448 litros": 8.118,
+   "promedio": 7.741
+  },
+  {
+   "λ": 1.0,
+   "Campana 60 cm": 10.194,
+   "Estufa empotrar cristal": 6.535,
+   "Lavadora 14 kilos": 7.108,
+   "Nevera 448 litros": 7.924,
+   "promedio": 7.94
+  }
+ ],
+ "spec": {
+  "Nevera 448 litros": [
+   "1",
+   "2",
+   "2",
+   "n"
+  ],
+  "Estufa empotrar cristal": [
+   "1",
+   "0",
+   "1",
+   "t"
+  ],
+  "Campana 60 cm": [
+   "1",
+   "1",
+   "2",
+   "n"
+  ],
+  "Lavadora 14 kilos": [
+   "1",
+   "0",
+   "3",
+   "t"
+  ]
+ },
+ "diag": [
+  {
+   "producto": "Nevera 448 litros",
+   "modelo": "ARIMA(2,1,2)+F1",
+   "AIC": -149.6547,
+   "Ljung-Box p(10)": 0.6814,
+   "Ljung-Box p(20)": 0.6045,
+   "Jarque-Bera p": 0.0001,
+   "Shapiro p": 0.0449
+  },
+  {
+   "producto": "Estufa empotrar cristal",
+   "modelo": "ARIMA(0,1,1)+F1",
+   "AIC": -223.9127,
+   "Ljung-Box p(10)": 0.165,
+   "Ljung-Box p(20)": 0.0336,
+   "Jarque-Bera p": 0.2517,
+   "Shapiro p": 0.1541
+  },
+  {
+   "producto": "Campana 60 cm",
+   "modelo": "ARIMA(1,1,2)+F1",
+   "AIC": -186.5246,
+   "Ljung-Box p(10)": 0.5399,
+   "Ljung-Box p(20)": 0.3426,
+   "Jarque-Bera p": 0.1625,
+   "Shapiro p": 0.1932
+  },
+  {
+   "producto": "Lavadora 14 kilos",
+   "modelo": "ARIMA(0,1,3)+F1",
+   "AIC": -149.9776,
+   "Ljung-Box p(10)": 0.6389,
+   "Ljung-Box p(20)": 0.32,
+   "Jarque-Bera p": 0.699,
+   "Shapiro p": 0.662
+  }
+ ],
+ "backtest_resumen": [
+  {
+   "modelo": "Ensamble ARIMA + Global",
+   "WAPE_medio": 4.595,
+   "MAE_medio": 46.186,
+   "RMSE_medio": 57.276,
+   "sesgo_medio": 22.57
+  },
+  {
+   "modelo": "Global skforecast (Ridge, diff=1)",
+   "WAPE_medio": 5.042,
+   "MAE_medio": 51.913,
+   "RMSE_medio": 64.239,
+   "sesgo_medio": 4.0
+  },
+  {
+   "modelo": "ARIMA Box-Jenkins",
+   "WAPE_medio": 6.622,
+   "MAE_medio": 64.808,
+   "RMSE_medio": 75.166,
+   "sesgo_medio": 41.141
+  },
+  {
+   "modelo": "Naive",
+   "WAPE_medio": 6.705,
+   "MAE_medio": 67.125,
+   "RMSE_medio": 85.727,
+   "sesgo_medio": -43.375
+  },
+  {
+   "modelo": "Naive estacional x crecimiento",
+   "WAPE_medio": 7.304,
+   "MAE_medio": 74.192,
+   "RMSE_medio": 93.102,
+   "sesgo_medio": 37.109
+  }
+ ],
+ "backtest_wape": [
+  {
+   "modelo": "Ensamble ARIMA + Global",
+   "Campana 60 cm": 3.24,
+   "Estufa empotrar cristal": 2.9,
+   "Lavadora 14 kilos": 6.89,
+   "Nevera 448 litros": 5.35
+  },
+  {
+   "modelo": "Global skforecast (Ridge, diff=1)",
+   "Campana 60 cm": 4.03,
+   "Estufa empotrar cristal": 4.36,
+   "Lavadora 14 kilos": 5.77,
+   "Nevera 448 litros": 6.01
+  },
+  {
+   "modelo": "ARIMA Box-Jenkins",
+   "Campana 60 cm": 4.31,
+   "Estufa empotrar cristal": 2.73,
+   "Lavadora 14 kilos": 13.08,
+   "Nevera 448 litros": 6.38
+  },
+  {
+   "modelo": "Naive",
+   "Campana 60 cm": 5.31,
+   "Estufa empotrar cristal": 3.21,
+   "Lavadora 14 kilos": 10.0,
+   "Nevera 448 litros": 8.3
+  },
+  {
+   "modelo": "Naive estacional x crecimiento",
+   "Campana 60 cm": 4.57,
+   "Estufa empotrar cristal": 6.16,
+   "Lavadora 14 kilos": 10.16,
+   "Nevera 448 litros": 8.32
+  }
+ ],
+ "hp_global": {
+  "alpha": 1.0,
+  "lags": 4
+ },
+ "sensibilidad_lambda": [
+  {
+   "λ": 0.0,
+   "Campana 60 cm": 4.306,
+   "Estufa empotrar cristal": 2.728,
+   "Lavadora 14 kilos": 13.078,
+   "Nevera 448 litros": 6.376,
+   "promedio": 6.622
+  },
+  {
+   "λ": 0.5,
+   "Campana 60 cm": 3.674,
+   "Estufa empotrar cristal": 2.568,
+   "Lavadora 14 kilos": 7.665,
+   "Nevera 448 litros": 7.219,
+   "promedio": 5.281
+  },
+  {
+   "λ": 1.0,
+   "Campana 60 cm": 3.682,
+   "Estufa empotrar cristal": 2.451,
+   "Lavadora 14 kilos": 6.317,
+   "Nevera 448 litros": 6.156,
+   "promedio": 4.652
+  }
+ ],
+ "recaudo_wape": [
+  {
+   "modelo": "Transferencia k·ventas(t-2) [ensamble ventas]",
+   "WAPE_medio": 6.909
+  },
+  {
+   "modelo": "ARIMA univariante (recaudo)",
+   "WAPE_medio": 6.976
+  },
+  {
+   "modelo": "Naive",
+   "WAPE_medio": 9.698
+  }
+ ],
+ "recaudo_wape_prod": [
+  {
+   "modelo": "Transferencia k·ventas(t-2) [ensamble ventas]",
+   "Campana 60 cm": 6.06,
+   "Estufa empotrar cristal": 7.09,
+   "Lavadora 14 kilos": 8.54,
+   "Nevera 448 litros": 5.94
+  },
+  {
+   "modelo": "ARIMA univariante (recaudo)",
+   "Campana 60 cm": 6.83,
+   "Estufa empotrar cristal": 7.0,
+   "Lavadora 14 kilos": 8.51,
+   "Nevera 448 litros": 5.56
+  },
+  {
+   "modelo": "Naive",
+   "Campana 60 cm": 7.65,
+   "Estufa empotrar cristal": 9.31,
+   "Lavadora 14 kilos": 12.92,
+   "Nevera 448 litros": 8.91
+  }
+ ],
+ "spec_final": {
+  "Nevera 448 litros": [
+   "1",
+   "2",
+   "2",
+   "n"
+  ],
+  "Estufa empotrar cristal": [
+   "1",
+   "0",
+   "1",
+   "t"
+  ],
+  "Campana 60 cm": [
+   "2",
+   "1",
+   "2",
+   "n"
+  ],
+  "Lavadora 14 kilos": [
+   "1",
+   "2",
+   "3",
+   "n"
+  ]
+ },
+ "lambda_final": {
+  "Nevera 448 litros": 0.0,
+  "Estufa empotrar cristal": 0.0,
+  "Campana 60 cm": 0.0,
+  "Lavadora 14 kilos": 0.0
+ },
+ "forecast_ventas": {
+  "fecha": [
+   "2025-12-29",
+   "2026-01-05",
+   "2026-01-12",
+   "2026-01-19",
+   "2026-01-26",
+   "2026-02-02",
+   "2026-02-09",
+   "2026-02-16",
+   "2026-02-23",
+   "2026-03-02",
+   "2026-03-09",
+   "2026-03-16",
+   "2026-03-23"
+  ],
+  "Nevera 448 litros": [
+   1076.8,
+   1069.3,
+   1063.0,
+   1055.6,
+   1046.7,
+   1038.8,
+   1030.4,
+   1022.3,
+   1014.4,
+   1006.9,
+   1000.1,
+   994.0,
+   988.7
+  ],
+  "Estufa empotrar cristal": [
+   1296.4,
+   1308.3,
+   1319.5,
+   1331.2,
+   1341.9,
+   1352.6,
+   1363.0,
+   1373.0,
+   1382.5,
+   1391.5,
+   1400.0,
+   1407.8,
+   1414.9
+  ],
+  "Campana 60 cm": [
+   1162.2,
+   1152.7,
+   1143.1,
+   1135.4,
+   1125.1,
+   1117.2,
+   1108.9,
+   1101.6,
+   1095.3,
+   1090.1,
+   1086.4,
+   1084.1,
+   1083.3
+  ],
+  "Lavadora 14 kilos": [
+   1020.4,
+   1028.0,
+   1022.9,
+   1008.9,
+   1004.7,
+   998.2,
+   984.9,
+   975.9,
+   967.7,
+   955.9,
+   945.9,
+   937.4,
+   927.7
+  ]
+ },
+ "recaudo_total": {
+  "fecha": [
+   "2025-12-29",
+   "2026-01-05",
+   "2026-01-12",
+   "2026-01-19",
+   "2026-01-26",
+   "2026-02-02",
+   "2026-02-09",
+   "2026-02-16",
+   "2026-02-23",
+   "2026-03-02",
+   "2026-03-09",
+   "2026-03-16",
+   "2026-03-23"
+  ],
+  "p10": [
+   6788.0,
+   6593.0,
+   6071.0,
+   6067.0,
+   6035.0,
+   6001.0,
+   5974.0,
+   5837.0,
+   5800.0,
+   5769.0,
+   5704.0,
+   5637.0,
+   5576.0
+  ],
+  "p50": [
+   7356.0,
+   7145.0,
+   7126.0,
+   7122.0,
+   7099.0,
+   7058.0,
+   7027.0,
+   6996.0,
+   6952.0,
+   6915.0,
+   6881.0,
+   6842.0,
+   6809.0
+  ],
+  "p90": [
+   7924.0,
+   7696.0,
+   7950.0,
+   7945.0,
+   8092.0,
+   8046.0,
+   8010.0,
+   7765.0,
+   7716.0,
+   7675.0,
+   7651.0,
+   7621.0,
+   7595.0
+  ],
+  "umbral_mcop": 5571.0,
+  "ult13_prom_mcop": 6964.0
+ },
+ "recaudo_por_producto_13sem_mcop": {
+  "Nevera 448 litros": 47114.0,
+  "Estufa empotrar cristal": 16933.0,
+  "Campana 60 cm": 5048.0,
+  "Lavadora 14 kilos": 22231.0
+ },
+ "politica": [
+  {
+   "producto": "Nevera 448 litros",
+   "demanda_prom_8sem": 1050.37,
+   "sd_error_semanal": 61.81,
+   "SS_PT": 101.98,
+   "ROP_PT": 1178.8,
+   "inv_actual": 1179.0,
+   "cobertura_actual_sem": 1.09,
+   "capacidad_p98": 1152.92,
+   "sem_demanda>capacidad": 0,
+   "lead_medio_d": 11.83,
+   "lead_sd_d": 3.2,
+   "lead_p95_d": 17.7,
+   "anticipacion_compra_sem": 3,
+   "SS_MP": 802.61,
+   "ROP_MP": 2577.28,
+   "cobertura_MP_sem": 2.45,
+   "%var_SS_por_proveedor": 97.27,
+   "estado_PT": "OK"
+  },
+  {
+   "producto": "Estufa empotrar cristal",
+   "demanda_prom_8sem": 1335.74,
+   "sd_error_semanal": 36.41,
+   "SS_PT": 60.08,
+   "ROP_PT": 1356.53,
+   "inv_actual": 1002.0,
+   "cobertura_actual_sem": 0.77,
+   "capacidad_p98": 1310.94,
+   "sem_demanda>capacidad": 11,
+   "lead_medio_d": 11.86,
+   "lead_sd_d": 3.2,
+   "lead_p95_d": 17.0,
+   "anticipacion_compra_sem": 3,
+   "SS_MP": 1011.56,
+   "ROP_MP": 3273.88,
+   "cobertura_MP_sem": 2.45,
+   "%var_SS_por_proveedor": 99.4,
+   "estado_PT": "PRODUCIR (bajo ROP)"
+  },
+  {
+   "producto": "Campana 60 cm",
+   "demanda_prom_8sem": 1130.78,
+   "sd_error_semanal": 45.71,
+   "SS_PT": 75.43,
+   "ROP_PT": 1237.65,
+   "inv_actual": 1053.0,
+   "cobertura_actual_sem": 0.91,
+   "capacidad_p98": 1297.16,
+   "sem_demanda>capacidad": 0,
+   "lead_medio_d": 12.06,
+   "lead_sd_d": 3.18,
+   "lead_p95_d": 17.85,
+   "anticipacion_compra_sem": 3,
+   "SS_MP": 853.39,
+   "ROP_MP": 2801.2,
+   "cobertura_MP_sem": 2.48,
+   "%var_SS_por_proveedor": 98.65,
+   "estado_PT": "PRODUCIR (bajo ROP)"
+  },
+  {
+   "producto": "Lavadora 14 kilos",
+   "demanda_prom_8sem": 1005.49,
+   "sd_error_semanal": 57.23,
+   "SS_PT": 94.44,
+   "ROP_PT": 1114.81,
+   "inv_actual": 1047.0,
+   "cobertura_actual_sem": 1.03,
+   "capacidad_p98": 1101.74,
+   "sem_demanda>capacidad": 0,
+   "lead_medio_d": 12.19,
+   "lead_sd_d": 3.87,
+   "lead_p95_d": 20.0,
+   "anticipacion_compra_sem": 3,
+   "SS_MP": 924.92,
+   "ROP_MP": 2676.24,
+   "cobertura_MP_sem": 2.66,
+   "%var_SS_por_proveedor": 98.18,
+   "estado_PT": "PRODUCIR (bajo ROP)"
+  }
+ ],
+ "plan_produccion": {
+  "fecha": [
+   "2025-12-29",
+   "2026-01-05",
+   "2026-01-12",
+   "2026-01-19",
+   "2026-01-26",
+   "2026-02-02",
+   "2026-02-09",
+   "2026-02-16",
+   "2026-02-23",
+   "2026-03-02",
+   "2026-03-09",
+   "2026-03-16",
+   "2026-03-23"
+  ],
+  "Nevera 448 litros": [
+   1069.0,
+   1063.0,
+   1056.0,
+   1047.0,
+   1039.0,
+   1030.0,
+   1022.0,
+   1014.0,
+   1007.0,
+   1000.0,
+   994.0,
+   989.0,
+   989.0
+  ],
+  "Estufa empotrar cristal": [
+   1311.0,
+   1311.0,
+   1311.0,
+   1311.0,
+   1311.0,
+   1311.0,
+   1311.0,
+   1311.0,
+   1311.0,
+   1311.0,
+   1311.0,
+   1311.0,
+   1311.0
+  ],
+  "Campana 60 cm": [
+   1297.0,
+   1183.0,
+   1135.0,
+   1125.0,
+   1117.0,
+   1109.0,
+   1102.0,
+   1095.0,
+   1090.0,
+   1086.0,
+   1084.0,
+   1083.0,
+   1083.0
+  ],
+  "Lavadora 14 kilos": [
+   1096.0,
+   1023.0,
+   1009.0,
+   1005.0,
+   998.0,
+   985.0,
+   976.0,
+   968.0,
+   956.0,
+   946.0,
+   937.0,
+   928.0,
+   928.0
+  ]
+ },
+ "inv_proyectado": {
+  "Nevera 448 litros": [
+   1171.0,
+   1165.0,
+   1158.0,
+   1149.0,
+   1141.0,
+   1132.0,
+   1124.0,
+   1116.0,
+   1109.0,
+   1102.0,
+   1096.0,
+   1091.0,
+   1091.0
+  ],
+  "Estufa empotrar cristal": [
+   1016.0,
+   1019.0,
+   1011.0,
+   990.0,
+   959.0,
+   918.0,
+   866.0,
+   804.0,
+   732.0,
+   651.0,
+   562.0,
+   466.0,
+   362.0
+  ],
+  "Campana 60 cm": [
+   1188.0,
+   1219.0,
+   1211.0,
+   1200.0,
+   1193.0,
+   1184.0,
+   1177.0,
+   1171.0,
+   1166.0,
+   1162.0,
+   1160.0,
+   1159.0,
+   1159.0
+  ],
+  "Lavadora 14 kilos": [
+   1122.0,
+   1117.0,
+   1103.0,
+   1099.0,
+   1093.0,
+   1079.0,
+   1070.0,
+   1062.0,
+   1050.0,
+   1040.0,
+   1032.0,
+   1022.0,
+   1022.0
+  ]
+ },
+ "demanda_13sem": {
+  "Nevera 448 litros": 13407.15839969428,
+  "Estufa empotrar cristal": 17682.599325166397,
+  "Campana 60 cm": 14485.484879168307,
+  "Lavadora 14 kilos": 12778.457929162181
+ },
+ "hist_cobertura": [
+  {
+   "producto": "Campana 60 cm",
+   "sem_cobertura<1 (%)": 13.46,
+   "sem_cobertura>3 (%)": 6.73,
+   "cobertura_media": 1.74,
+   "cobertura_sd": 0.69
+  },
+  {
+   "producto": "Estufa empotrar cristal",
+   "sem_cobertura<1 (%)": 27.88,
+   "sem_cobertura>3 (%)": 0.0,
+   "cobertura_media": 1.22,
+   "cobertura_sd": 0.37
+  },
+  {
+   "producto": "Lavadora 14 kilos",
+   "sem_cobertura<1 (%)": 2.88,
+   "sem_cobertura>3 (%)": 31.73,
+   "cobertura_media": 2.51,
+   "cobertura_sd": 1.0
+  },
+  {
+   "producto": "Nevera 448 litros",
+   "sem_cobertura<1 (%)": 5.77,
+   "sem_cobertura>3 (%)": 14.42,
+   "cobertura_media": 2.11,
+   "cobertura_sd": 0.81
+  }
+ ],
+ "alertas": [
+  {
+   "tipo": "Inventario",
+   "producto": "Estufa empotrar cristal",
+   "alerta": "Inventario 1002 und (0.8 sem) < ROP 1357: producir por encima de la demanda"
+  },
+  {
+   "tipo": "Inventario",
+   "producto": "Campana 60 cm",
+   "alerta": "Inventario 1053 und (0.9 sem) < ROP 1238: producir por encima de la demanda"
+  },
+  {
+   "tipo": "Inventario",
+   "producto": "Lavadora 14 kilos",
+   "alerta": "Inventario 1047 und (1.0 sem) < ROP 1115: producir por encima de la demanda"
+  },
+  {
+   "tipo": "Capacidad",
+   "producto": "Estufa empotrar cristal",
+   "alerta": "Demanda pronosticada > capacidad demostrada (1311 und) en 11 de 13 semanas"
+  },
+  {
+   "tipo": "Capacidad",
+   "producto": "Campana 60 cm",
+   "alerta": "1 semana(s) con el plan en tope de capacidad (recomponer inventario)"
+  },
+  {
+   "tipo": "Proveedor",
+   "producto": "Nevera 448 litros",
+   "alerta": "97% del SS de materia prima se debe al lead time (P95 = 18 d vs medio 12 d); comprar con 3 sem de anticipación"
+  },
+  {
+   "tipo": "Proveedor",
+   "producto": "Estufa empotrar cristal",
+   "alerta": "99% del SS de materia prima se debe al lead time (P95 = 17 d vs medio 12 d); comprar con 3 sem de anticipación"
+  },
+  {
+   "tipo": "Proveedor",
+   "producto": "Campana 60 cm",
+   "alerta": "99% del SS de materia prima se debe al lead time (P95 = 18 d vs medio 12 d); comprar con 3 sem de anticipación"
+  },
+  {
+   "tipo": "Proveedor",
+   "producto": "Lavadora 14 kilos",
+   "alerta": "98% del SS de materia prima se debe al lead time (P95 = 20 d vs medio 12 d); comprar con 3 sem de anticipación"
+  },
+  {
+   "tipo": "Cartera",
+   "producto": "Campana 60 cm",
+   "alerta": "Mora media 4 sem = 36 d > 125% de su mediana (26 d)"
+  },
+  {
+   "tipo": "Cartera",
+   "producto": "Lavadora 14 kilos",
+   "alerta": "Mora media 4 sem = 41 d > 125% de su mediana (30 d)"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+modelo,producto,MAE,RMSE,WAPE_%,sesgo
+Naive,Nevera 448 litros,83.308,110.572,8.299,-49.692
+Naive,Estufa empotrar cristal,38.0,47.006,3.212,-6.769
+Naive,Campana 60 cm,59.462,72.422,5.307,-42.769
+Naive,Lavadora 14 kilos,87.731,112.909,10.001,-74.269
+Naive estacional x crecimiento,Nevera 448 litros,83.47,100.725,8.316,51.549
+Naive estacional x crecimiento,Estufa empotrar cristal,72.878,88.461,6.16,15.937
+Naive estacional x crecimiento,Campana 60 cm,51.257,66.49,4.575,14.344
+Naive estacional x crecimiento,Lavadora 14 kilos,89.164,116.733,10.165,66.607
+ARIMA Box-Jenkins,Nevera 448 litros,63.997,71.885,6.376,47.391
+ARIMA Box-Jenkins,Estufa empotrar cristal,32.273,38.741,2.728,11.108
+ARIMA Box-Jenkins,Campana 60 cm,48.248,57.284,4.306,-8.651
+ARIMA Box-Jenkins,Lavadora 14 kilos,114.715,132.753,13.078,114.715
+"Global skforecast (Ridge, diff=1)",Nevera 448 litros,60.327,73.405,6.01,1.691
+"Global skforecast (Ridge, diff=1)",Estufa empotrar cristal,51.573,64.258,4.359,38.23
+"Global skforecast (Ridge, diff=1)",Campana 60 cm,45.116,54.892,4.027,-7.908
+"Global skforecast (Ridge, diff=1)",Lavadora 14 kilos,50.635,64.399,5.772,-16.014
+Ensamble ARIMA + Global,Nevera 448 litros,53.71,65.387,5.351,24.541
+Ensamble ARIMA + Global,Estufa empotrar cristal,34.296,43.399,2.899,24.669
+Ensamble ARIMA + Global,Campana 60 cm,36.263,45.583,3.237,-8.28
+Ensamble ARIMA + Global,Lavadora 14 kilos,60.473,74.734,6.894,49.351
